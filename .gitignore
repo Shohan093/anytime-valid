@@ -1,0 +1,58 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.ipynb_checkpoints/
+
+# ---------- Environments ----------
+.venv/
+venv/
+env/
+.env
+
+# ---------- Editors / OS ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---------- Raw datasets (scripts download these) ----------
+data/
+*.tar.gz
+*.tgz
+*.zip
+*.parquet
+.cache/
+
+# ---------- HuggingFace / torch caches ----------
+hf_cache/
+transformers_cache/
+
+# ---------- LaTeX build artifacts ----------
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.nav
+*.out
+*.snm
+*.synctex.gz
+*.toc
+*.vrb
+*.bcf
+*.run.xml
+manuscript/*.pdf
+
+# ---------- Superseded plotting scripts (hand-transcribed numbers) ----------
+experiments/phase1/plot_figures.py
+experiments/phase1/runs/
+experiments/phase1/figures/
+experiments/phase0/results/
+experiments/phase0/FINDINGS.md
+experiments/phase1/FINDINGS.md
